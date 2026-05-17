@@ -1,0 +1,42 @@
+.reminders-page { display: flex; flex-direction: column; gap: 20px; }
+
+.rem-tabs { display: flex; gap: 8px; }
+.rem-tab {
+  padding: 8px 18px; border-radius: 20px; font-size: 13px; font-weight: 600;
+  border: 1.5px solid var(--border); background: var(--card); color: var(--text-mid);
+  cursor: pointer; transition: all 0.15s;
+}
+.rem-tab:hover { border-color: var(--blue); color: var(--blue); }
+.rem-tab.active { background: var(--navy); color: white; border-color: var(--navy); }
+
+.reminders-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+.reminder-card { overflow: hidden; transition: transform 0.2s; }
+.reminder-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.reminder-card.overdue { border-left: 3px solid var(--red) !important; }
+.reminder-card.completed { opacity: 0.6; }
+
+.rem-card-header {
+  display: flex; align-items: flex-start; gap: 12px;
+  padding: 16px; border-bottom: 1px solid var(--border);
+}
+.rem-type-icon { font-size: 24px; flex-shrink: 0; }
+.rem-title { font-weight: 700; font-size: 14px; color: var(--text); }
+.rem-desc { font-size: 12px; color: var(--text-mid); margin-top: 3px; }
+
+.rem-card-body { padding: 12px 16px; }
+.rem-date { font-size: 13px; font-weight: 600; color: var(--text-mid); display: flex; align-items: center; gap: 8px; }
+.today-date { color: var(--blue); }
+.overdue-date { color: var(--red); }
+
+.today-badge { background: #dbeafe; color: #1d4ed8; padding: 2px 8px; border-radius: 10px; font-size: 10px; font-weight: 700; text-transform: uppercase; }
+.overdue-badge { background: #fee2e2; color: #b91c1c; padding: 2px 8px; border-radius: 10px; font-size: 10px; font-weight: 700; text-transform: uppercase; }
+
+.rem-card-actions {
+  display: flex; gap: 8px; padding: 10px 16px;
+  border-top: 1px solid var(--border); background: var(--bg);
+}

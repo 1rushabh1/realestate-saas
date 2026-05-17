@@ -1,0 +1,50 @@
+.admin-page { display: flex; flex-direction: column; gap: 24px; }
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+.admin-stat { padding: 20px; }
+
+.admin-tabs { display: flex; gap: 8px; }
+
+.agents-table {
+  overflow-x: auto;
+  padding: 0 4px 4px;
+}
+
+.agents-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.agents-table th {
+  background: var(--bg);
+  padding: 10px 14px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-mid);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.agents-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--bg);
+  vertical-align: middle;
+}
+
+.agents-table tr:hover td { background: var(--bg); }
+
+@media (max-width: 1100px) {
+  .admin-stats { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 768px) {
+  .admin-stats { grid-template-columns: 1fr 1fr; }
+}

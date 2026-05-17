@@ -1,0 +1,51 @@
+.documents-page { display: flex; flex-direction: column; gap: 20px; }
+
+.cat-filters { display: flex; gap: 8px; flex-wrap: wrap; }
+.cat-filter-btn {
+  padding: 7px 14px; border-radius: 20px; font-size: 12px; font-weight: 600;
+  border: 1.5px solid var(--border); background: var(--card); color: var(--text-mid);
+  cursor: pointer; transition: all 0.15s;
+}
+.cat-filter-btn:hover { border-color: var(--cc, var(--blue)); color: var(--cc, var(--blue)); }
+.cat-filter-btn.active { background: var(--cc, var(--navy)); color: white; border-color: transparent; }
+
+.docs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.doc-card { overflow: hidden; transition: transform 0.2s, box-shadow 0.2s; }
+.doc-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+
+.doc-icon-wrap {
+  padding: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.doc-body { padding: 14px; }
+.doc-name {
+  font-weight: 700; font-size: 14px; color: var(--text);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  margin-bottom: 8px;
+}
+.doc-meta { display: flex; gap: 10px; font-size: 11px; color: var(--text-light); flex-wrap: wrap; }
+
+.doc-actions {
+  display: flex; gap: 8px; padding: 10px 14px;
+  border-top: 1px solid var(--border); background: var(--bg);
+}
+
+.dropzone {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 32px;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: var(--bg);
+}
+.dropzone:hover, .dropzone.active { border-color: var(--blue); background: #eff6ff; }
+.dropzone.has-file { border-color: var(--green); background: #f0fdf4; border-style: solid; }

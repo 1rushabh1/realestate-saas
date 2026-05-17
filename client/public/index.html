@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f2744" />
+    <meta name="description" content="PropEstate - Real Estate Listing & CRM SaaS Platform" />
+    <meta name="keywords" content="real estate, property, listing, CRM, agent, buy, rent, India" />
+    <meta property="og:title" content="PropEstate - Find Your Dream Property" />
+    <meta property="og:description" content="Browse properties, connect with agents, and close deals faster." />
+    <meta property="og:type" content="website" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <title>PropEstate — Real Estate SaaS Platform</title>
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body { font-family: 'DM Sans', sans-serif; background: #f0f4f8; }
+      #root { min-height: 100vh; }
+      .app-loader {
+        display: flex; align-items: center; justify-content: center;
+        height: 100vh; background: #0f2744; flex-direction: column; gap: 20px;
+      }
+      .app-loader-icon {
+        width: 64px; height: 64px;
+        background: linear-gradient(135deg, #f26522, #ff8a4a);
+        border-radius: 16px; display: flex; align-items: center;
+        justify-content: center; font-size: 30px;
+        animation: bounce 1s ease-in-out infinite;
+      }
+      .app-loader p { color: rgba(255,255,255,0.5); font-size: 14px; }
+      @keyframes bounce {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-8px); }
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root">
+      <div class="app-loader">
+        <div class="app-loader-icon">🏠</div>
+        <p>Loading PropEstate...</p>
+      </div>
+    </div>
+  </body>
+</html>
